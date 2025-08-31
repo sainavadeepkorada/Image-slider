@@ -1,0 +1,53 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background-color: rgb(65, 80, 94);
+}
+.slide-container {
+    position: relative;
+    width: 100% ;
+}
+.slide img{
+    width: 100%;
+    height: 45vh;
+    padding: 10px 0px;
+}
+.arrow {
+    cursor: pointer;
+    position: absolute;
+    top: 45%;
+    padding: 8px 20px;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background-color: rgb(65, 80, 94);
+    user-select: none;
+    
+}
+.next {
+    right:10px;
+}
+.prev {
+    left:10px;
+}
+.caption {
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(178, 191, 38);
+    padding:15px 0px;
+}
+.slide {
+    display: none;
+}
